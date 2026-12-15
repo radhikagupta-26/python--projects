@@ -1,2 +1,2 @@
 # python--projects
-A simple calculator project using Python.
+A smart calculator project using Python.
